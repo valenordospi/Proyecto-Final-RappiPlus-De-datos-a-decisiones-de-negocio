@@ -21,5 +21,4 @@ Evaluación integral del desempeño del servicio **RappiPlus** para apoyar decis
 * **Dashboard en Power BI (`Proyecto_Final.pbix`)** en Google Drive *(pendiente exportar/añadir capturas de pantalla directamente en este repositorio y actualizar los CSV limpios tras revisión)*[cite: 4].
 
 ## 5. Evidencia concreta
-* **Notebook en este repositorio:** `S12 Estudiante_Proyecto_Final.ipynb`[cite: 4]
-* **Dashboard en Google Drive:** [https://drive.google.com/file/d/1M7ObJ6PYiP2CZyQBF8_opEifKqL5bERi/view?usp=sharing[cite: 4]](https://drive.google.com/file/d/1M7ObJ6PYiP2CZyQBF8_opEifKqL5bERi/view?usp=drive_link)
+* **Notebook en este repositorio:** `S12 Estudiante_Proyecto_Final.ipynb`
