@@ -1,7 +1,5 @@
 # Proyecto Final RappiPlus: De datos a decisiones de negocio
 
-> **Estado del portafolio:** Borrador en construcción para revisión y retroalimentación de *coaching*.
-
 ## 1. De qué trata el proyecto
 Evaluación integral del desempeño del servicio **RappiPlus** para apoyar decisiones de negocio basadas en datos, respondiendo preguntas clave sobre confiabilidad de los datos, rentabilidad, embudo de conversión (*funnel*), retención por cohortes, impacto de cambios en la interfaz de *checkout* (prueba A/B) y comunicación de resultados[cite: 4].
 
